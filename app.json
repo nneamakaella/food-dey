@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "Food Dey",
+    "slug": "food-dey",
+    "scheme": "fooddey",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "plugins": ["expo-router"],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "android": {
+      "package": "com.fooddey.app"
+    },
+    "ios": {
+      "bundleIdentifier": "com.fooddey.app"
+    }
+  }
+}
